@@ -1,0 +1,6 @@
+// utils/keyConstants.ts
+export const INFURA_PROJECT_KEY = process.env.INFURA_PROJECT_ID;
+// process.env.NEXT_PUBLIC_SEPOLIA_RPC_URL;
+export const CONTRACT_ADDRESS = process.env.NEXT_PUBLIC_CONTRACT_ADDRESS;
+// '0x7C8441Fe48785FEe84F113e3E9Cf8dF8F1327840';
+// process.env.NEXT_PUBLIC_CONTRACT_ADDRESS;
